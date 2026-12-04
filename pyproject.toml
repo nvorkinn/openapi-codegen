@@ -20,7 +20,7 @@ yaml = ["pyyaml"]
 
 [dependency-groups]
 # What development needs: PyYAML, the libraries the generated code imports, and the test and lint tools.
-dev = ["pytest", "pyyaml", "pydantic", "requests", "flask", "ruff==0.16.10"]
+dev = ["pytest", "pyyaml", "pydantic", "requests", "flask", "ruff==0.17.6"]
 
 [project.scripts]
 openapi-codegen = "openapi_codegen.__main__:main"
