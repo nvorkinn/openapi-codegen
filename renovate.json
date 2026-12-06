@@ -1,4 +1,4 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
-  "extends": ["github>nvorkinn/.github#v1.8.0"]
+  "extends": ["github>nvorkinn/.github#v1.9.0"]
 }
