@@ -1,5 +1,5 @@
 [build-system]
-requires = ["uv_build>=0.13,<0.14"]
+requires = ["uv_build>=0.14,<0.15"]
 build-backend = "uv_build"
 
 [project]
@@ -20,7 +20,7 @@ yaml = ["pyyaml"]
 
 [dependency-groups]
 # What development needs: PyYAML, the libraries the generated code imports, and the test and lint tools.
-dev = ["pytest", "pyyaml", "pydantic", "requests", "flask", "ruff==0.17.7"]
+dev = ["pytest", "pyyaml", "pydantic", "requests", "flask", "ruff==0.17.8"]
 
 [project.scripts]
 openapi-codegen = "openapi_codegen.__main__:main"
