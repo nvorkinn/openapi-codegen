@@ -1,0 +1,3 @@
+# The uv that CI and the release run: setup-uv installs this one, and Renovate bumps it. No Python, as CI's matrix has
+# those that are supported.
+uv 0.14.0

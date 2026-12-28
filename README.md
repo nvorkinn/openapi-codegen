@@ -167,6 +167,8 @@ uv run ruff check . && uv run ruff format --check .
 uv run pytest
 ```
 
+`uv run pre-commit install` has Ruff check each commit.
+
 `tests/data/device_api.json` is a copy of [auth-broker](https://github.com/nvorkinn/auth-broker)'s
 `openapi.json`, used as a small real-world spec.
 
