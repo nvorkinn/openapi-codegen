@@ -11,7 +11,7 @@ import requests
 from openapi_codegen.__main__ import main
 
 ROOT = Path(__file__).resolve().parents[1]
-# A copy of auth-broker's openapi.json: a real, small spec with a secured route, a header and nullable fields.
+# A real, small spec with a secured route, a header and nullable fields.
 DEVICE_SPEC = ROOT / "tests" / "data" / "device_api.json"
 # Device auth with roles as scopes, alternatives, two schemes at once, an open route, a path parameter and a body.
 AUTH_SPEC = ROOT / "tests" / "data" / "auth_api.json"

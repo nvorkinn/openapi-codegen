@@ -4,14 +4,14 @@ name: Release
 # dashboard: release
 
 # Pushing a tag v<version> (from main) builds the package and creates a GitHub release for it with the wheel, the
-# sdist and their checksums attached, so other projects can depend on a released file, whose hash their lockfile
-# records, instead of on a git tag. The release only exists once everything it ships has been built and tried.
+# sdist and their checksums attached. Other projects depend on the tag (see the README's Install). The release only
+# exists once everything it ships has been built and tried.
 #
 # The package's version is stamped from the tag when it is built, so there is nothing to raise in pyproject.toml
 # first (its `version` is only a placeholder for checkouts) and no way for the two to disagree.
 #
-# Same shape as pi-dashboard's release workflow. To build a tag that was pushed before this workflow existed, or to
-# add the files to a release that is already there, run it by hand (Actions > Release > Run workflow) with the tag.
+# To build a tag that was pushed before this workflow existed, or to add the files to a release that is already there,
+# run it by hand (Actions > Release > Run workflow) with the tag.
 
 on:
   push:
@@ -103,8 +103,8 @@ jobs:
         with:
           name: dist
           path: dist
-      # Unlike pi-dashboard's, no --clobber: a released file is never replaced, so a hash a lockfile recorded stays
-      # valid. If a file is already on the release this stops rather than swapping it.
+      # No --clobber: a released file is never replaced. If a file is already on the release this stops rather than
+      # swapping it.
       - name: Create the GitHub release, or add the files to the one that exists
         run: |
           if gh release view "$TAG" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then

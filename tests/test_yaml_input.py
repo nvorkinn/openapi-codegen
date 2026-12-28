@@ -12,7 +12,7 @@ from openapi_codegen.generate import generate, load
 from openapi_codegen.schema import SpecError
 
 ROOT = Path(__file__).resolve().parents[1]
-# A copy of auth-broker's openapi.json: a real, small spec with a secured route, a header and nullable fields.
+# A real, small spec with a secured route, a header and nullable fields.
 DEVICE_SPEC = ROOT / "tests" / "data" / "device_api.json"
 
 HAND_WRITTEN = """\
