@@ -56,6 +56,8 @@ jobs:
         with:
           ref: ${{ env.TAG }}
       - uses: astral-sh/setup-uv@v10.4.2
+        with:
+          version-file: .tool-versions
       # Only the files that get built carry this version; nothing is committed. --frozen: no lockfile, no sync.
       - name: Stamp version
         run: |
